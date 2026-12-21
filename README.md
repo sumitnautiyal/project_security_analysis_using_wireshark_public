@@ -8,7 +8,7 @@
 
 > **CS 527 — Mobile System Security**  
 > **School of Computing, Binghamton University**  
-> **Authors:** Sumit Nautiyal  
+> **Team course project**  
 > **Instructor:** Dr. Guanhua Yan  
 > *May 2025*
 
